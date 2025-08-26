@@ -1,0 +1,32 @@
+{
+  "name": "shot-diff",
+  "version": "0.1.0",
+  "description": "\ud83d\udcf8 Tiny visual regression CLI: take screenshots with Puppeteer, compare with baselines via pixelmatch.",
+  "bin": {
+    "shot-diff": "bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "node bin/cli.js --help",
+    "snap": "node bin/cli.js snap",
+    "compare": "node bin/cli.js compare",
+    "run": "node bin/cli.js run"
+  },
+  "keywords": [
+    "visual regression",
+    "screenshot",
+    "puppeteer",
+    "pixelmatch",
+    "testing",
+    "ci"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "minimist": "^1.2.8",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0",
+    "puppeteer": "^23.6.0"
+  }
+}

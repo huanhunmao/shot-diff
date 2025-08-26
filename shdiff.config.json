@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://example.com",
+      "width": 1280,
+      "height": 800,
+      "fullPage": false,
+      "threshold": 0.1
+    }
+  ]
+}
